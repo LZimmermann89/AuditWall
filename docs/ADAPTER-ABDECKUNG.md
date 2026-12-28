@@ -78,10 +78,16 @@ Die Angaben stützen sich auf die [Hook-Dokumentation von
 Codex](https://developers.openai.com/codex/hooks) und wurden mit Codex CLI 0.172.0
 nachgestellt.
 
+Am 28.12.2026 lief dazu eine echte Sitzung mit Codex CLI 0.180.0 auf dem Mac
+(`codex exec`): Dateiänderung, Shell-Befehle und Antwort standen in der Akte, ein
+`mkfs`-Aufruf wurde vor der Ausführung gesperrt, ein Testschlüssel geschwärzt.
+
 - **Erst vertrauen, dann läuft es.** Codex führt neue und geänderte Hooks erst aus,
   wenn du ihnen in Codex mit `/hooks` vertraut hast. Hooks im Projektordner lädt es
   nur in Projekten, denen du vertraust. Ob beides geschehen ist, kann AuditWall nicht
   sehen; `auditwall doctor` erinnert daran.
+  Auch `codex exec` überspringt Hooks in einem Projekt ohne Vertrauen und gibt dazu nur
+  eine Warnung aus; in der Akte steht dann nichts.
 - **Sperren wirken.** AuditWall antwortet mit `permissionDecision: "deny"`, und Codex
   führt den Aufruf nicht aus. Das gilt für Shell-Befehle, für `apply_patch` und für
   Aufrufe, die neuere Modelle aus JavaScript heraus starten.
