@@ -69,6 +69,10 @@ exportierte Audit-Paket ist zusätzlich mit deinem Schlüssel signiert (Ed25519)
 | Gemini CLI  | `auditwall install gemini`                                     | ja      | ja, ab März 2026 |
 | Aider       | `auditwall install aider` und `auditwall import-aider <datei>` | nein    | nein             |
 
+Mit echten Sitzungen geprüft sind Claude Code und Codex (Codex CLI 0.180.0). Gemini CLI
+und Aider sind nach deren Dokumentation angebunden und bisher nur in automatischen Tests
+gelaufen.
+
 Was jeder Agent meldet und was nicht, steht in
 [Adapter-Abdeckung](docs/ADAPTER-ABDECKUNG.md).
 
