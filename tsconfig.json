@@ -1,0 +1,18 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/audit-store" },
+    { "path": "packages/redactor" },
+    { "path": "packages/policy-engine" },
+    { "path": "packages/explainer" },
+    { "path": "packages/claude-adapter" },
+    { "path": "packages/codex-adapter" },
+    { "path": "packages/gemini-cli-adapter" },
+    { "path": "packages/aider-adapter" },
+    { "path": "packages/export-pack" },
+    { "path": "packages/cli" },
+    { "path": "src/tsconfig.shared.json" },
+    { "path": "src/tsconfig.main.json" },
+    { "path": "src/tsconfig.renderer.json" }
+  ]
+}

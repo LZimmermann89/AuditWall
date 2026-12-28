@@ -1,0 +1,71 @@
+{
+  "$doku": [
+    "Allowlist für scripts/assert-no-paid-gates.mjs (Free-Forever-Guard).",
+    "Jeder Eintrag unterdrückt Treffer genau eines Musters in einem Pfad und MUSS begründet sein.",
+    "Felder pro Eintrag:",
+    "  pfad: relativer Pfad ab Repo-Wurzel, '/'-getrennt; '*' = ein Pfadsegment, '**' = beliebig tief",
+    "  musterId: Muster-ID des Guards (z. B. plan-gate, telemetrie-sdk, phone-home) oder '*'",
+    "  enthaelt: optional; der Treffer wird nur unterdrückt, wenn die Zeile diesen Text enthält (macht Einträge eng)",
+    "  begruendung: Pflicht; warum der Treffer KEIN Verstoß gegen FREE_FOREVER.md ist",
+    "Beispiel:",
+    "  { \"pfad\": \"src/shared/texte.ts\", \"musterId\": \"plan-gate\", \"enthaelt\": \"Free Forever\", \"begruendung\": \"UI-Text, der erklärt, dass es keine Bezahl-Gates gibt.\" }",
+    "Einträge so eng wie möglich halten (konkrete Datei + enthaelt statt '**' + '*')."
+  ],
+  "eintraege": [
+    {
+      "pfad": "packages/redactor/src/patterns.ts",
+      "musterId": "telemetrie-sdk",
+      "enthaelt": "segment.length < PATH_SEGMENT_MAX_LENGTH",
+      "begruendung": "Fehlalarm auf den Variablennamen »segment« (Segment eines Dateipfads in isLikelyPathToken). Kein Bezug zu einem Telemetrie-Anbieter, kein Netzwerk-Code in diesem Paket."
+    },
+    {
+      "pfad": "packages/redactor/src/patterns.ts",
+      "musterId": "telemetrie-sdk",
+      "enthaelt": "SENSITIVE_KEY_SEGMENTS.has(segment.toLowerCase())",
+      "begruendung": "Fehlalarm auf den Variablennamen »segment« (Namenssegment eines JSON-Schlüssels in isSensitiveKeyName). Kein Bezug zu einem Telemetrie-Anbieter, kein Netzwerk-Code in diesem Paket."
+    },
+    {
+      "pfad": "packages/policy-engine/src/rules.ts",
+      "musterId": "billing-anbieter",
+      "enthaelt": "'billing',",
+      "begruendung": "Fehlalarm auf das Wort »billing« in SENSITIVE_CODE_KEYWORDS: Die Policy Engine markiert Änderungen an Abrechnungs- und Payment-Code als hohes Risiko (Standardregel flag-sensitive-code-area). Kein Zahlungsanbieter, kein Netzwerk-Code in diesem Paket."
+    },
+    {
+      "pfad": "packages/aider-adapter/src/**",
+      "musterId": "analytics-endpunkt",
+      "begruendung": "Der Aider-Adapter LIEST Aiders eigene, lokale Analytics-JSONL (--analytics-log) und schaltet Aiders REMOTE-Analytics AUS (der Installer setzt analytics: false). Das Wort »analytics« bezeichnet Aiders Mechanismus, AuditWall wertet keine Nutzung aus. Das phone-home-Muster (HTTP-URLs im Runtime-Code) bleibt aktiv."
+    },
+    {
+      "pfad": "packages/aider-adapter/src/hooks-installer.ts",
+      "musterId": "telemetrie-sdk",
+      "enthaelt": "Mixpanel",
+      "begruendung": "Kommentar, der erklärt, dass der Installer Aiders REMOTE-Telemetrie über analytics: false AUSschaltet. Es wird kein Telemetrie-SDK eingebunden und kein Anbieter kontaktiert, das phone-home-Muster bleibt aktiv."
+    },
+    {
+      "pfad": "packages/cli/src/commands/install-aider.ts",
+      "musterId": "analytics-endpunkt",
+      "begruendung": "»install aider« trägt Aiders LOKALEN analytics-log ein und schaltet Aiders REMOTE-Analytics AUS (analytics: false). Das Wort »analytics« bezeichnet Aiders Einstellung, AuditWall wertet keine Nutzung aus. Das phone-home-Muster bleibt aktiv."
+    },
+    {
+      "pfad": "packages/cli/src/commands/install-aider.ts",
+      "musterId": "telemetrie-sdk",
+      "enthaelt": "Mixpanel",
+      "begruendung": "Kommentar, der erklärt, dass der Installer Aiders REMOTE-Telemetrie über analytics: false AUSschaltet. Es wird kein Telemetrie-SDK eingebunden und kein Anbieter kontaktiert, das phone-home-Muster bleibt aktiv."
+    },
+    {
+      "pfad": "packages/cli/src/commands/import-aider.ts",
+      "musterId": "analytics-endpunkt",
+      "begruendung": "»import-aider« LIEST Aiders lokale Analytics-JSONL (aus --analytics-log) und schreibt sie in die lokale Audit-Akte. Das Wort »analytics« bezeichnet Aiders Datei. Das Kommando liest nur eine lokale Datei, das phone-home-Muster bleibt aktiv."
+    },
+    {
+      "pfad": "packages/cli/src/help.ts",
+      "musterId": "analytics-endpunkt",
+      "begruendung": "Hilfetexte für »install aider« und »import-aider« erklären Aiders lokalen analytics-log und dass Aiders REMOTE-Analytics über analytics: false ausbleibt. Kein Netzwerk-Code."
+    },
+    {
+      "pfad": "packages/cli/src/cli.ts",
+      "musterId": "analytics-endpunkt",
+      "begruendung": "Der Dispatcher reicht den Pfad zu Aiders »analytics-log« an »install aider« durch und beschreibt »import-aider«. Das Wort »analytics« bezeichnet Aiders Einstellung oder Datei. Das phone-home-Muster bleibt aktiv."
+    }
+  ]
+}

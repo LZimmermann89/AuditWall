@@ -1,0 +1,116 @@
+# AuditWall: CI
+#
+# Verwendet nur die Actions actions/checkout und actions/setup-node von GitHub,
+# jeweils auf einen Commit festgelegt.
+#
+# Der Free-Forever-Guard (scripts/assert-no-paid-gates.mjs) prüft die Zusagen aus
+# FREE_FOREVER.md bei jedem Push und Pull Request.
+
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  pruefung:
+    name: Lint, Typecheck, Tests, Free-Forever-Guard, Build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Code auschecken
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Node.js 26 einrichten
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 26
+          cache: npm
+
+      - name: Dependencies installieren
+        run: npm ci
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Formatierung prüfen
+        run: npm run format:check
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Tests
+        run: npm test
+
+      # Coverage-Schwellen je Kernpaket (≥ 80 %
+      # Statements). Die Thresholds stehen in den vitest.config.ts der
+      # Pakete; ein Unterschreiten lässt diesen Schritt fehlschlagen.
+      # Je Paket ausgeführt: Im Workspace-Modus würde Vitest die
+      # Coverage über alle Projekte mitteln und die Paket-Schwellen ignorieren.
+      - name: Coverage-Schwellen Kernpakete (≥ 80 % Statements)
+        run: |
+          for paket in audit-store redactor explainer cli; do
+            echo "Coverage: packages/$paket"
+            (cd "packages/$paket" && npx vitest run --coverage)
+          done
+
+      - name: Free-Forever-Guard
+        run: node scripts/assert-no-paid-gates.mjs
+
+      - name: Build
+        run: npm run build
+
+      # Der Isolationstest und die Prüfung der SBOM-Struktur laufen schon in `npm test`
+      # (tests/unit/network-isolation.test.ts, tests/unit/generate-sbom.test.ts). Hier
+      # laufen die Skripte zusätzlich so, wie man sie von Hand aufruft.
+      - name: SBOM erzeugen (CycloneDX 1.5, zero-dep)
+        run: node scripts/generate-sbom.mjs
+
+      - name: Netzwerk-Isolationstest (standalone)
+        run: node scripts/network-isolation-test.mjs
+
+      - name: Checksummen erzeugen und prüfen
+        run: |
+          node scripts/verify-checksums.mjs generate sbom.cdx.json --out SHASUMS256.txt
+          node scripts/verify-checksums.mjs check --file SHASUMS256.txt
+
+      # Hohe und kritische Schwachstellen lassen den Lauf scheitern.
+      - name: npm audit (high/critical = Fehler)
+        run: npm audit --audit-level=high
+
+  # Der Port-Nachweis an der laufenden App braucht eine Anzeige und lsof/pgrep. Der
+  # Runner hat keine Anzeige: Mit AUDITWALL_SKIP_RUNTIME=1 baut dieser Schritt die App und
+  # meldet den Nachweis als übersprungen. Den Nachweis selbst fährst du auf einem Rechner
+  # mit Anzeige (npm run app:test:runtime).
+  laufzeit-kein-port:
+    name: App bauen (Port-Nachweis ohne Anzeige übersprungen)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Code auschecken
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Node.js 26 einrichten
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 26
+          cache: npm
+
+      - name: Dependencies installieren
+        run: npm ci
+
+      - name: App bauen, Port-Nachweis überspringen
+        env:
+          AUDITWALL_SKIP_RUNTIME: '1'
+        run: npm run app:test:runtime

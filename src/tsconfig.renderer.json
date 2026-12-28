@@ -1,0 +1,14 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "composite": true,
+    "rootDir": "renderer",
+    "outDir": "../app-dist/.tsc/renderer",
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "types": [],
+    "jsx": "react-jsx",
+    "jsxImportSource": "preact"
+  },
+  "include": ["renderer/**/*.ts", "renderer/**/*.tsx"],
+  "references": [{ "path": "./tsconfig.shared.json" }]
+}

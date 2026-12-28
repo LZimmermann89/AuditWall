@@ -1,0 +1,53 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`generateSessionMd > erzeugt die deutsche Timeline (Snapshot) 1`] = `
+"# Audit-Session abc123
+
+> Diese Datei ist ein Derivat aus \`events.jsonl\` und \`manifest.json\` und nicht Teil der Hash-Kette.
+> Beweiskraft haben \`events.jsonl\`, \`hash-chain.jsonl\` und \`manifest.json\`: prüfbar mit \`auditwall verify\`.
+
+| Feld | Wert |
+| --- | --- |
+| Agent | claude-code (Version: unknown) |
+| Modell | claude-sonnet |
+| Session-ID | abc123 |
+| Workspace | firma-x |
+| Arbeitsverzeichnis | /tmp/projekt |
+| Gestartet | 2026-07-05 14:32:10 UTC |
+| Beendet | 2026-07-05 14:33:22 UTC |
+| Redaktionsmodus | 2 (Standard: Inhalte redigiert) |
+| Schema-Version | 0.1.0 |
+| Tool-Version | 0.1.0 |
+| Maschine (pseudonymisiert) | sha256:0123456789abcdef |
+
+## Timeline
+
+- **14:32:10**: Session gestartet (Agent: claude-code, Modell: claude-sonnet)
+- **14:32:22**: User-Prompt eingereicht: „Bitte behebe den Fehler in der Login-Prüfung und führe die Tests aus.“
+- **14:32:33**: Tool-Aufruf geplant: Edit
+  - Erklärung: Die KI plant eine Änderung an src/auth.ts.
+- **14:33:01**: Tool ausgeführt: Bash
+  - Erklärung: Die KI hat npm test ausgeführt. Ergebnis: 12 passed, 1 failed.
+  - ⚠️ Risiko: mittel (auth-code-betroffen)
+- **14:33:22**: Session beendet
+
+## Integrität
+
+- Events: 5
+- Hash-Kette: gültig
+
+## Erfassungsgrad
+
+- Adapter: Claude Code (Agent-Kennung \`claude-code\`)
+- In dieser Session real erfasste Ereignisarten: prompt.user, session.end, session.start, tool.post, tool.pre
+- Hinweis: Claude-Code-Hooks liefern den Lebenszyklus weitgehend vollständig (Session, Prompts, Assistant-Antworten, Tool-Aufrufe vor/nach Ausführung, Policy-Entscheidungen). Die internen „Gedanken" des Modells und Folgen im Betriebssystem, zu denen kein Hook auslöst, fehlen. AuditWall behauptet deshalb keine Vollständigkeit.
+- Nicht (verlässlich) erfasst:
+  - die Antwort einer Person im Freigabe-Dialog (Claude Code meldet sie nicht; belegt ist nur, ob die Aktion danach lief)
+  - die internen „Gedanken" des Modells (sie sind nicht beobachtbar)
+  - Folgen im Betriebssystem, zu denen Claude Code keinen Hook auslöst
+
+---
+
+_Erstellt lokal durch AuditWall. Es wurden keine Daten übertragen. Die Akte zeigt beobachtbare Handlungen. Die internen Gedanken des Modells zeigt sie nicht._
+"
+`;

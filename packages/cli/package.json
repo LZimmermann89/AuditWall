@@ -1,0 +1,40 @@
+{
+  "name": "auditwall",
+  "version": "1.1.1",
+  "description": "AuditWall: kostenloser, lokaler Rekorder für KI-Coding-Agenten (CLI).",
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "bin": {
+    "auditwall": "./dist/bin.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "scripts": {
+    "prepack": "node ../../scripts/lizenz-beilegen.mjs"
+  },
+  "dependencies": {
+    "@auditwall/aider-adapter": "*",
+    "@auditwall/audit-store": "*",
+    "@auditwall/claude-adapter": "*",
+    "@auditwall/codex-adapter": "*",
+    "@auditwall/explainer": "*",
+    "@auditwall/export-pack": "*",
+    "@auditwall/gemini-cli-adapter": "*",
+    "@auditwall/policy-engine": "*",
+    "@auditwall/redactor": "*"
+  }
+}

@@ -1,0 +1,62 @@
+Lizenz der Dokumentation / Documentation License
+=================================================
+
+Die Dokumentation des Projekts AuditWall (alle Inhalte im Verzeichnis
+docs/ sowie als Dokumentation gekennzeichnete Texte wie README.md) steht
+unter der Lizenz:
+
+    Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright 2026 Lars Zimmermann
+
+Der Quellcode des Projekts ist davon nicht betroffen; er steht unter der
+Apache License 2.0 (siehe LICENSE im Wurzelverzeichnis des Repositories).
+
+--------------------------------------------------------------------------
+
+Zusammenfassung in eigenen Worten (ersetzt den Lizenztext nicht)
+----------------------------------------------------------------
+
+Du darfst:
+
+  Teilen:      das Material in jedem Format oder Medium vervielfältigen
+               und weiterverbreiten, auch kommerziell.
+  Bearbeiten:  das Material verändern und darauf aufbauen, auch
+               kommerziell.
+
+Solange du dich an die Bedingungen hältst, kann der Lizenzgeber diese
+Freiheiten nicht widerrufen.
+
+Bedingungen:
+
+  Namensnennung: Nenne den Urheber ("Lars Zimmermann, Projekt
+               AuditWall"), setze einen Link zur Lizenz und gib an, ob du
+               etwas geändert hast. Die Angabe darf nicht so wirken, als
+               unterstütze der Lizenzgeber dich oder deine Nutzung.
+
+  Keine weiteren Einschränkungen: Du darfst keine zusätzlichen Klauseln
+               oder technischen Verfahren einsetzen, die anderen etwas
+               untersagen, was die Lizenz erlaubt.
+
+Hinweise:
+
+  Für gemeinfreie Bestandteile und für Nutzungen, die das Urheberrecht
+  ohnehin erlaubt, brauchst du die Lizenz nicht.
+
+  Es gibt keine Garantien. Andere Rechte, etwa Persönlichkeits-,
+  Datenschutz- oder Kennzeichenrechte, können deine Nutzung einschränken.
+  Hinweise zu Name und Logo stehen in TRADEMARKS.md.
+
+--------------------------------------------------------------------------
+
+Diese Zusammenfassung ist keine Lizenz und ersetzt den rechtsverbindlichen
+Lizenztext nicht. Der vollständige, rechtsverbindliche Lizenztext ist
+abrufbar unter:
+
+  https://creativecommons.org/licenses/by/4.0/legalcode
+
+Deutsche Zusammenfassung von Creative Commons:
+
+  https://creativecommons.org/licenses/by/4.0/deed.de
+
+Dokumentation: CC BY 4.0

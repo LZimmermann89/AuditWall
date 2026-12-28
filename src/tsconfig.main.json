@@ -1,0 +1,20 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "composite": true,
+    "rootDir": ".",
+    "outDir": "../app-dist/.tsc/main",
+    "types": ["node"]
+  },
+  "include": ["main/**/*.ts", "preload/**/*.ts"],
+  "references": [
+    { "path": "./tsconfig.shared.json" },
+    { "path": "../packages/audit-store" },
+    { "path": "../packages/redactor" },
+    { "path": "../packages/policy-engine" },
+    { "path": "../packages/claude-adapter" },
+    { "path": "../packages/codex-adapter" },
+    { "path": "../packages/export-pack" },
+    { "path": "../packages/cli" }
+  ]
+}

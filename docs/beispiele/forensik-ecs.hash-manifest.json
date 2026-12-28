@@ -1,0 +1,37 @@
+{
+  "algorithm": "sha256",
+  "file": "forensik-ecs.jsonl",
+  "line_count": 7,
+  "file_sha256": "11954af76c886335324f67a1ff007c89b249399459755cb7d33dde92d73f0b6e",
+  "lines": [
+    {
+      "n": 1,
+      "sha256": "1d6dbb734b6bc716fff20140e0b29db0d05c70c0fdd317fad0e857b00da340fc"
+    },
+    {
+      "n": 2,
+      "sha256": "de0bbb9fab0b88691e37cd2f9b637f2faeaede6eee0e7d947e5329b4e0b6b705"
+    },
+    {
+      "n": 3,
+      "sha256": "a60f6f6c1b5b1609bdf6d0cf0c0c040cca773b45b044b937ef35b48478a111cb"
+    },
+    {
+      "n": 4,
+      "sha256": "d2ca049b0aed34c11c6a51eccae080c7c67e64733763fd4d87f290bc9b4ac9a1"
+    },
+    {
+      "n": 5,
+      "sha256": "20b6d2a416b6d00aaf3bd5be61499f5831c80dbbfe09aa55221368f67f413971"
+    },
+    {
+      "n": 6,
+      "sha256": "2c67eeb6be20cea4407c7434de1dbe405dc9cf13b16dda474865de54e9ecbe56"
+    },
+    {
+      "n": 7,
+      "sha256": "3b6e27080c55dc78083f2db27918313db3a65f3323ee84c42df7e516db48bce9"
+    }
+  ],
+  "note": "Integritätsnachweis: sha256 je Zeile und über die Gesamtdatei. Lokal erzeugt, keine Datenübertragung."
+}

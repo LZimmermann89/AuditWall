@@ -1,0 +1,6 @@
+$ auditwall verify demo-2026-05-04-01
+Prüfe Session: ~/AuditWall/default/sessions/2026-05-04/2026-05-04T09-00-00Z-claude-code-demo-202
+Hash-Kette: gültig, 7 Event(s) nachgerechnet.
+Manifest-Datei-Hashes: gültig, 6 Datei(en) nachgerechnet.
+
+Ergebnis: GÜLTIG. Hash-Kette und verankerte Dateien sind unverändert. Hinweis: Signiert wird erst das Audit-Pack (auditwall export). Die übrigen Angaben im Manifest sind hier noch nicht durch eine Signatur gedeckt.

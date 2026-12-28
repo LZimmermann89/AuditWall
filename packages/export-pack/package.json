@@ -1,0 +1,31 @@
+{
+  "name": "@auditwall/export-pack",
+  "version": "1.1.1",
+  "description": "Audit-Pack, Reports und Signierung (AuditWall).",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "scripts": {
+    "prepack": "node ../../scripts/lizenz-beilegen.mjs"
+  },
+  "dependencies": {
+    "@auditwall/audit-store": "*",
+    "@auditwall/redactor": "*"
+  }
+}

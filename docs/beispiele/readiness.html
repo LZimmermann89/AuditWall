@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audit-Readiness-Report: default</title>
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: Helvetica, Arial, sans-serif; color: #1a1a1a; background: #fff;
+    max-width: 860px; margin: 0 auto; padding: 32px 24px; line-height: 1.5; }
+  h1 { font-size: 24px; margin: 0 0 4px; }
+  h2 { font-size: 18px; margin: 26px 0 8px; border-bottom: 2px solid #e0e0e0; padding-bottom: 4px; }
+  table { border-collapse: collapse; width: 100%; margin: 8px 0; font-size: 14px; }
+  th, td { border: 1px solid #d0d0d0; padding: 6px 8px; text-align: left; }
+  thead th { background: #f2f2f2; }
+  ul { padding-left: 22px; }
+  .kpi { display: flex; flex-wrap: wrap; gap: 12px; margin: 12px 0; }
+  .kpi div { border: 1px solid #d0d0d0; border-radius: 8px; padding: 10px 14px; min-width: 140px; }
+  .kpi b { display: block; font-size: 22px; }
+  footer { margin-top: 28px; padding-top: 12px; border-top: 2px solid #e0e0e0; font-size: 13px; color: #444; }
+  @media print { body { max-width: none; padding: 0; } }
+</style>
+</head>
+<body>
+<h1>Audit-Readiness-Report</h1>
+<p>Workspace: <strong>default</strong> · Berichtszeitpunkt: 2026-05-04 09:00:30 UTC</p>
+
+<div class="kpi">
+  <div><b>1</b>auditierte Sessions</div>
+  <div><b>1</b>auffällige Aktionen</div>
+  <div><b>0</b>davon gesperrt oder abgelehnt</div>
+  <div><b>1</b>Secret-Funde</div>
+  <div><b>0</b>im strengeren Modus blockierbar</div>
+</div>
+
+<h2>Genutzte Agenten</h2>
+<ul><li>claude-code 1.2.3</li></ul>
+
+<h2>Auffällige Aktionen</h2>
+<table><thead><tr><th>Stufe</th><th>Aktion/Signal</th><th>Anzahl</th></tr></thead><tbody><tr><td>mittel</td><td>destruktives-kommando:rm-rf</td><td>1</td></tr></tbody></table>
+
+<h2>Secret-Funde / Redaktionen</h2>
+<table><thead><tr><th>Muster</th><th>Anzahl</th></tr></thead><tbody><tr><td>aws-access-key-id</td><td>1</td></tr></tbody></table>
+
+<h2>Riskante MCP-Server</h2>
+<p><em>Keine MCP-Server-Nutzung aufgezeichnet.</em></p>
+
+<h2>Repos ohne KI-Regeln</h2>
+<p><em>Keine Repos ohne KI-Regeln festgestellt.</em></p>
+<p><em>Nicht prüfbar:</em></p><ul><li>/home/dev/projekt-shop</li></ul>
+
+<h2>Fehlende Policies</h2>
+<ul><li>Session „2026-05-04T09-00-00Z-claude-code-demo-202“: auffällige Aktionen ohne aufgezeichnete Policy-Auswertung.</li><li>Über alle Sessions wurden keine Policy-Entscheidungen aufgezeichnet. Ist eine Policy/Regelmenge aktiv?</li></ul>
+
+<h2>Fehlende Audit-Nachweise</h2>
+<p><em>Keine fehlenden Nachweise: alle Sessions vollständig und unverändert.</em></p>
+
+<footer>
+
+<p>Dieser Report wurde lokal erstellt. Es wurden keine Daten übertragen.<br>Soll daraus ein formaler Auditbericht werden, gib das Exportpaket selbst an dein Audit-Team weiter.</p>
+</footer>
+</body>
+</html>

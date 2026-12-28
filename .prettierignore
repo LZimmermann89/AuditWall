@@ -1,0 +1,14 @@
+# Build- und Paketartefakte
+node_modules
+dist
+app-dist
+coverage
+package-lock.json
+*.tsbuildinfo
+
+# Maschinell erzeugte Demo-Belege (scripts/demo-session.mjs). Sie werden aus
+# den Paketen selbst erzeugt und nicht von Hand gepflegt.
+docs/beispiele
+
+# Erzeugter Demo-Ausgabeordner (Default-Ziel von scripts/demo-session.mjs)
+demo-output

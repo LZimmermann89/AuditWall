@@ -1,0 +1,20 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "composite": true,
+    "rootDir": "src",
+    "outDir": "dist"
+  },
+  "include": ["src"],
+  "references": [
+    { "path": "../audit-store" },
+    { "path": "../redactor" },
+    { "path": "../policy-engine" },
+    { "path": "../explainer" },
+    { "path": "../claude-adapter" },
+    { "path": "../codex-adapter" },
+    { "path": "../gemini-cli-adapter" },
+    { "path": "../aider-adapter" },
+    { "path": "../export-pack" }
+  ]
+}

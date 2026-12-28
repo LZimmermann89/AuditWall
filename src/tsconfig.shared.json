@@ -1,0 +1,10 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "composite": true,
+    "rootDir": "shared",
+    "outDir": "../app-dist/.tsc/shared"
+  },
+  "include": ["shared/**/*.ts"],
+  "references": [{ "path": "../packages/policy-engine" }]
+}

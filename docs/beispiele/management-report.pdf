@@ -1,0 +1,328 @@
+%PDF-1.4
+%âãÏÓ
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 6930 >>
+stream
+BT /F1 8 Tf 1 0 0 1 56.00 42.00 Tm (Dieser Bericht wurde lokal erstellt. Es wurden keine Daten übertragen.) Tj ET
+BT /F2 19 Tf 1 0 0 1 56.00 752.75 Tm (Management-Report) Tj ET
+BT /F1 11 Tf 1 0 0 1 56.00 731.55 Tm (Verständliche Zusammenfassung einer aufgezeichneten KI-Programmiersitzung.) Tj ET
+0.9 0.9 0.9 rg 56.00 697.00 483.00 23.40 re f 0 0 0 rg
+BT /F2 11 Tf 1 0 0 1 60.00 704.30 Tm (Feld) Tj ET
+BT /F2 11 Tf 1 0 0 1 301.50 704.30 Tm (Wert) Tj ET
+0.75 G 0.6 w 56.00 720.40 m 539.00 720.40 l S
+0.75 G 0.6 w 56.00 697.00 m 539.00 697.00 l S
+0.75 G 0.6 w 56.00 720.40 m 56.00 697.00 l S
+0.75 G 0.6 w 297.50 720.40 m 297.50 697.00 l S
+0.75 G 0.6 w 539.00 720.40 m 539.00 697.00 l S
+BT /F1 11 Tf 1 0 0 1 60.00 680.90 Tm (Sitzung \(ID\)) Tj ET
+BT /F1 11 Tf 1 0 0 1 301.50 680.90 Tm (demo-2026-05-04-01) Tj ET
+0.75 G 0.6 w 56.00 697.00 m 539.00 697.00 l S
+0.75 G 0.6 w 56.00 673.60 m 539.00 673.60 l S
+0.75 G 0.6 w 56.00 697.00 m 56.00 673.60 l S
+0.75 G 0.6 w 297.50 697.00 m 297.50 673.60 l S
+0.75 G 0.6 w 539.00 697.00 m 539.00 673.60 l S
+BT /F1 11 Tf 1 0 0 1 60.00 657.50 Tm (Agent) Tj ET
+BT /F1 11 Tf 1 0 0 1 301.50 657.50 Tm (claude-code) Tj ET
+0.75 G 0.6 w 56.00 673.60 m 539.00 673.60 l S
+0.75 G 0.6 w 56.00 650.20 m 539.00 650.20 l S
+0.75 G 0.6 w 56.00 673.60 m 56.00 650.20 l S
+0.75 G 0.6 w 297.50 673.60 m 297.50 650.20 l S
+0.75 G 0.6 w 539.00 673.60 m 539.00 650.20 l S
+BT /F1 11 Tf 1 0 0 1 60.00 634.10 Tm (Modell) Tj ET
+BT /F1 11 Tf 1 0 0 1 301.50 634.10 Tm (claude-opus-4) Tj ET
+0.75 G 0.6 w 56.00 650.20 m 539.00 650.20 l S
+0.75 G 0.6 w 56.00 626.80 m 539.00 626.80 l S
+0.75 G 0.6 w 56.00 650.20 m 56.00 626.80 l S
+0.75 G 0.6 w 297.50 650.20 m 297.50 626.80 l S
+0.75 G 0.6 w 539.00 650.20 m 539.00 626.80 l S
+BT /F1 11 Tf 1 0 0 1 60.00 610.70 Tm (Arbeitsbereich) Tj ET
+BT /F1 11 Tf 1 0 0 1 301.50 610.70 Tm (default) Tj ET
+0.75 G 0.6 w 56.00 626.80 m 539.00 626.80 l S
+0.75 G 0.6 w 56.00 603.40 m 539.00 603.40 l S
+0.75 G 0.6 w 56.00 626.80 m 56.00 603.40 l S
+0.75 G 0.6 w 297.50 626.80 m 297.50 603.40 l S
+0.75 G 0.6 w 539.00 626.80 m 539.00 603.40 l S
+BT /F1 11 Tf 1 0 0 1 60.00 587.30 Tm (Arbeitsverzeichnis) Tj ET
+BT /F1 11 Tf 1 0 0 1 301.50 587.30 Tm (/home/dev/projekt-shop) Tj ET
+0.75 G 0.6 w 56.00 603.40 m 539.00 603.40 l S
+0.75 G 0.6 w 56.00 580.00 m 539.00 580.00 l S
+0.75 G 0.6 w 56.00 603.40 m 56.00 580.00 l S
+0.75 G 0.6 w 297.50 603.40 m 297.50 580.00 l S
+0.75 G 0.6 w 539.00 603.40 m 539.00 580.00 l S
+BT /F1 11 Tf 1 0 0 1 60.00 563.90 Tm (Gestartet) Tj ET
+BT /F1 11 Tf 1 0 0 1 301.50 563.90 Tm (2026-05-04 09:00:00 UTC) Tj ET
+0.75 G 0.6 w 56.00 580.00 m 539.00 580.00 l S
+0.75 G 0.6 w 56.00 556.60 m 539.00 556.60 l S
+0.75 G 0.6 w 56.00 580.00 m 56.00 556.60 l S
+0.75 G 0.6 w 297.50 580.00 m 297.50 556.60 l S
+0.75 G 0.6 w 539.00 580.00 m 539.00 556.60 l S
+BT /F1 11 Tf 1 0 0 1 60.00 540.50 Tm (Beendet) Tj ET
+BT /F1 11 Tf 1 0 0 1 301.50 540.50 Tm (2026-05-04 09:00:30 UTC) Tj ET
+0.75 G 0.6 w 56.00 556.60 m 539.00 556.60 l S
+0.75 G 0.6 w 56.00 533.20 m 539.00 533.20 l S
+0.75 G 0.6 w 56.00 556.60 m 56.00 533.20 l S
+0.75 G 0.6 w 297.50 556.60 m 297.50 533.20 l S
+0.75 G 0.6 w 539.00 556.60 m 539.00 533.20 l S
+BT /F1 11 Tf 1 0 0 1 60.00 517.10 Tm (Berichtszeitpunkt) Tj ET
+BT /F1 11 Tf 1 0 0 1 301.50 517.10 Tm (2026-05-04 09:00:30 UTC) Tj ET
+0.75 G 0.6 w 56.00 533.20 m 539.00 533.20 l S
+0.75 G 0.6 w 56.00 509.80 m 539.00 509.80 l S
+0.75 G 0.6 w 56.00 533.20 m 56.00 509.80 l S
+0.75 G 0.6 w 297.50 533.20 m 297.50 509.80 l S
+0.75 G 0.6 w 539.00 533.20 m 539.00 509.80 l S
+BT /F1 11 Tf 1 0 0 1 60.00 493.70 Tm (Redaktionsmodus) Tj ET
+BT /F1 11 Tf 1 0 0 1 301.50 493.70 Tm (Modus 2 \(Standard: Inhalte redigiert\)) Tj ET
+0.75 G 0.6 w 56.00 509.80 m 539.00 509.80 l S
+0.75 G 0.6 w 56.00 486.40 m 539.00 486.40 l S
+0.75 G 0.6 w 56.00 509.80 m 56.00 486.40 l S
+0.75 G 0.6 w 297.50 509.80 m 297.50 486.40 l S
+0.75 G 0.6 w 539.00 509.80 m 539.00 486.40 l S
+BT /F1 11 Tf 1 0 0 1 60.00 470.30 Tm (Integrität \(Hash-Kette\)) Tj ET
+BT /F1 11 Tf 1 0 0 1 301.50 470.30 Tm (gültig) Tj ET
+0.75 G 0.6 w 56.00 486.40 m 539.00 486.40 l S
+0.75 G 0.6 w 56.00 463.00 m 539.00 463.00 l S
+0.75 G 0.6 w 56.00 486.40 m 56.00 463.00 l S
+0.75 G 0.6 w 297.50 486.40 m 297.50 463.00 l S
+0.75 G 0.6 w 539.00 486.40 m 539.00 463.00 l S
+BT /F1 11 Tf 1 0 0 1 60.00 446.90 Tm (Tool-Version) Tj ET
+BT /F1 11 Tf 1 0 0 1 301.50 446.90 Tm (1.1.1) Tj ET
+0.75 G 0.6 w 56.00 463.00 m 539.00 463.00 l S
+0.75 G 0.6 w 56.00 439.60 m 539.00 439.60 l S
+0.75 G 0.6 w 56.00 463.00 m 56.00 439.60 l S
+0.75 G 0.6 w 297.50 463.00 m 297.50 439.60 l S
+0.75 G 0.6 w 539.00 463.00 m 539.00 439.60 l S
+BT /F1 11 Tf 1 0 0 1 60.00 423.50 Tm (Maschine \(pseudonym.\)) Tj ET
+BT /F1 11 Tf 1 0 0 1 301.50 423.50 Tm (sha256:ca6b623d6ca27bc5) Tj ET
+0.75 G 0.6 w 56.00 439.60 m 539.00 439.60 l S
+0.75 G 0.6 w 56.00 416.20 m 539.00 416.20 l S
+0.75 G 0.6 w 56.00 439.60 m 56.00 416.20 l S
+0.75 G 0.6 w 297.50 439.60 m 297.50 416.20 l S
+0.75 G 0.6 w 539.00 439.60 m 539.00 416.20 l S
+BT /F2 14 Tf 1 0 0 1 56.00 387.30 Tm (Executive Summary) Tj ET
+BT /F1 11 Tf 1 0 0 1 56.00 368.35 Tm (Ein KI-Programmierassistent \(Agent „claude-code“, Modell „claude-opus-4“\) wurde in dieser) Tj ET
+BT /F1 11 Tf 1 0 0 1 56.00 352.95 Tm (Sitzung aufgezeichnet. Insgesamt wurden 7 Ereignisse protokolliert. Dabei wurden 0) Tj ET
+BT /F1 11 Tf 1 0 0 1 56.00 337.55 Tm (Datei-Änderungen und 2 ausgeführte Kommandos beobachtet.) Tj ET
+BT /F1 11 Tf 1 0 0 1 56.00 317.75 Tm (Es wurde 1 Aktion mit erhöhtem Risiko festgestellt \(siehe Risikoliste\).) Tj ET
+BT /F1 11 Tf 1 0 0 1 56.00 297.95 Tm (In den aufgezeichneten Inhalten wurde 1 vertrauliche Angabe \(z. B. Passwörter oder) Tj ET
+BT /F1 11 Tf 1 0 0 1 56.00 282.55 Tm (Zugangsschlüssel\) automatisch unkenntlich gemacht \(redigiert\), bevor sie gespeichert wurde.) Tj ET
+BT /F1 11 Tf 1 0 0 1 56.00 262.75 Tm (Die fälschungssichtbare Aufzeichnung ist unverändert \(Hash-Kette geschlossen, Prüfung: gültig\).) Tj ET
+BT /F2 14 Tf 1 0 0 1 56.00 231.10 Tm (Leicht erklärt) Tj ET
+BT /F1 11 Tf 1 0 0 1 56.00 212.15 Tm (Die folgende Aufzählung beschreibt in einfachen Worten Schritt für Schritt, was in dieser Sitzung) Tj ET
+BT /F1 11 Tf 1 0 0 1 56.00 196.75 Tm (geschehen ist.) Tj ET
+BT /F1 11 Tf 1 0 0 1 56.00 176.95 Tm (1. Eine Person hat der KI eine Aufgabe gestellt.) Tj ET
+BT /F1 11 Tf 1 0 0 1 56.00 157.15 Tm (2. Die KI hat 2 Kommandos ausgeführt.) Tj ET
+BT /F1 11 Tf 1 0 0 1 56.00 137.35 Tm (3. Die KI hat Tests laufen lassen, um die Änderungen zu überprüfen.) Tj ET
+BT /F1 11 Tf 1 0 0 1 56.00 117.55 Tm (4. Bei einer Aktion wurde ein erhöhtes Risiko festgestellt \(Einzelheiten in der Risiko-Liste\).) Tj ET
+BT /F1 11 Tf 1 0 0 1 56.00 97.75 Tm (5. Erkannt wurde: Diese Aktion wurde als riskant eingestuft.) Tj ET
+BT /F1 11 Tf 1 0 0 1 56.00 77.95 Tm (6. Dabei wurde eine vertrauliche Angabe \(zum Beispiel ein Passwort\) automatisch unkenntlich) Tj ET
+BT /F1 11 Tf 1 0 0 1 56.00 62.55 Tm (gemacht, bevor sie gespeichert wurde.) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 7792 >>
+stream
+BT /F1 8 Tf 1 0 0 1 56.00 42.00 Tm (Dieser Bericht wurde lokal erstellt. Es wurden keine Daten übertragen.) Tj ET
+BT /F1 11 Tf 1 0 0 1 56.00 773.35 Tm (7. Am Ende hat die KI zusammengefasst, was sie getan hat.) Tj ET
+BT /F2 14 Tf 1 0 0 1 56.00 741.70 Tm (Was wurde gemacht?) Tj ET
+0.9 0.9 0.9 rg 56.00 708.00 483.00 23.40 re f 0 0 0 rg
+BT /F2 11 Tf 1 0 0 1 60.00 715.30 Tm (Kennzahl) Tj ET
+BT /F2 11 Tf 1 0 0 1 301.50 715.30 Tm (Anzahl) Tj ET
+0.75 G 0.6 w 56.00 731.40 m 539.00 731.40 l S
+0.75 G 0.6 w 56.00 708.00 m 539.00 708.00 l S
+0.75 G 0.6 w 56.00 731.40 m 56.00 708.00 l S
+0.75 G 0.6 w 297.50 731.40 m 297.50 708.00 l S
+0.75 G 0.6 w 539.00 731.40 m 539.00 708.00 l S
+BT /F1 11 Tf 1 0 0 1 60.00 691.90 Tm (Protokollierte Ereignisse) Tj ET
+BT /F1 11 Tf 1 0 0 1 301.50 691.90 Tm (7) Tj ET
+0.75 G 0.6 w 56.00 708.00 m 539.00 708.00 l S
+0.75 G 0.6 w 56.00 684.60 m 539.00 684.60 l S
+0.75 G 0.6 w 56.00 708.00 m 56.00 684.60 l S
+0.75 G 0.6 w 297.50 708.00 m 297.50 684.60 l S
+0.75 G 0.6 w 539.00 708.00 m 539.00 684.60 l S
+BT /F1 11 Tf 1 0 0 1 60.00 668.50 Tm (Nutzeranweisungen) Tj ET
+BT /F1 11 Tf 1 0 0 1 301.50 668.50 Tm (1) Tj ET
+0.75 G 0.6 w 56.00 684.60 m 539.00 684.60 l S
+0.75 G 0.6 w 56.00 661.20 m 539.00 661.20 l S
+0.75 G 0.6 w 56.00 684.60 m 56.00 661.20 l S
+0.75 G 0.6 w 297.50 684.60 m 297.50 661.20 l S
+0.75 G 0.6 w 539.00 684.60 m 539.00 661.20 l S
+BT /F1 11 Tf 1 0 0 1 60.00 645.10 Tm (Ausgeführte Werkzeug-Aufrufe) Tj ET
+BT /F1 11 Tf 1 0 0 1 301.50 645.10 Tm (2) Tj ET
+0.75 G 0.6 w 56.00 661.20 m 539.00 661.20 l S
+0.75 G 0.6 w 56.00 637.80 m 539.00 637.80 l S
+0.75 G 0.6 w 56.00 661.20 m 56.00 637.80 l S
+0.75 G 0.6 w 297.50 661.20 m 297.50 637.80 l S
+0.75 G 0.6 w 539.00 661.20 m 539.00 637.80 l S
+BT /F1 11 Tf 1 0 0 1 60.00 621.70 Tm (davon mit Fehler beendet) Tj ET
+BT /F1 11 Tf 1 0 0 1 301.50 621.70 Tm (0) Tj ET
+0.75 G 0.6 w 56.00 637.80 m 539.00 637.80 l S
+0.75 G 0.6 w 56.00 614.40 m 539.00 614.40 l S
+0.75 G 0.6 w 56.00 637.80 m 56.00 614.40 l S
+0.75 G 0.6 w 297.50 637.80 m 297.50 614.40 l S
+0.75 G 0.6 w 539.00 637.80 m 539.00 614.40 l S
+BT /F1 11 Tf 1 0 0 1 60.00 598.30 Tm (Datei-Änderungen) Tj ET
+BT /F1 11 Tf 1 0 0 1 301.50 598.30 Tm (0) Tj ET
+0.75 G 0.6 w 56.00 614.40 m 539.00 614.40 l S
+0.75 G 0.6 w 56.00 591.00 m 539.00 591.00 l S
+0.75 G 0.6 w 56.00 614.40 m 56.00 591.00 l S
+0.75 G 0.6 w 297.50 614.40 m 297.50 591.00 l S
+0.75 G 0.6 w 539.00 614.40 m 539.00 591.00 l S
+BT /F1 11 Tf 1 0 0 1 60.00 574.90 Tm (Ausgeführte Kommandos) Tj ET
+BT /F1 11 Tf 1 0 0 1 301.50 574.90 Tm (2) Tj ET
+0.75 G 0.6 w 56.00 591.00 m 539.00 591.00 l S
+0.75 G 0.6 w 56.00 567.60 m 539.00 567.60 l S
+0.75 G 0.6 w 56.00 591.00 m 56.00 567.60 l S
+0.75 G 0.6 w 297.50 591.00 m 297.50 567.60 l S
+0.75 G 0.6 w 539.00 591.00 m 539.00 567.60 l S
+BT /F1 11 Tf 1 0 0 1 60.00 551.50 Tm (Bitten um Freigabe) Tj ET
+BT /F1 11 Tf 1 0 0 1 301.50 551.50 Tm (0) Tj ET
+0.75 G 0.6 w 56.00 567.60 m 539.00 567.60 l S
+0.75 G 0.6 w 56.00 544.20 m 539.00 544.20 l S
+0.75 G 0.6 w 56.00 567.60 m 56.00 544.20 l S
+0.75 G 0.6 w 297.50 567.60 m 297.50 544.20 l S
+0.75 G 0.6 w 539.00 567.60 m 539.00 544.20 l S
+BT /F1 11 Tf 1 0 0 1 60.00 528.10 Tm (davon danach ausgeführt) Tj ET
+BT /F1 11 Tf 1 0 0 1 301.50 528.10 Tm (0) Tj ET
+0.75 G 0.6 w 56.00 544.20 m 539.00 544.20 l S
+0.75 G 0.6 w 56.00 520.80 m 539.00 520.80 l S
+0.75 G 0.6 w 56.00 544.20 m 56.00 520.80 l S
+0.75 G 0.6 w 297.50 544.20 m 297.50 520.80 l S
+0.75 G 0.6 w 539.00 544.20 m 539.00 520.80 l S
+BT /F1 11 Tf 1 0 0 1 60.00 504.70 Tm (davon ohne aufgezeichnetes Ergebnis) Tj ET
+BT /F1 11 Tf 1 0 0 1 301.50 504.70 Tm (0) Tj ET
+0.75 G 0.6 w 56.00 520.80 m 539.00 520.80 l S
+0.75 G 0.6 w 56.00 497.40 m 539.00 497.40 l S
+0.75 G 0.6 w 56.00 520.80 m 56.00 497.40 l S
+0.75 G 0.6 w 297.50 520.80 m 297.50 497.40 l S
+0.75 G 0.6 w 539.00 520.80 m 539.00 497.40 l S
+BT /F1 11 Tf 1 0 0 1 60.00 481.30 Tm (Von AuditWall gesperrte Aktionen) Tj ET
+BT /F1 11 Tf 1 0 0 1 301.50 481.30 Tm (0) Tj ET
+0.75 G 0.6 w 56.00 497.40 m 539.00 497.40 l S
+0.75 G 0.6 w 56.00 474.00 m 539.00 474.00 l S
+0.75 G 0.6 w 56.00 497.40 m 56.00 474.00 l S
+0.75 G 0.6 w 297.50 497.40 m 297.50 474.00 l S
+0.75 G 0.6 w 539.00 497.40 m 539.00 474.00 l S
+BT /F1 11 Tf 1 0 0 1 60.00 457.90 Tm (Abgelehnte Aktionen) Tj ET
+BT /F1 11 Tf 1 0 0 1 301.50 457.90 Tm (0) Tj ET
+0.75 G 0.6 w 56.00 474.00 m 539.00 474.00 l S
+0.75 G 0.6 w 56.00 450.60 m 539.00 450.60 l S
+0.75 G 0.6 w 56.00 474.00 m 56.00 450.60 l S
+0.75 G 0.6 w 297.50 474.00 m 297.50 450.60 l S
+0.75 G 0.6 w 539.00 474.00 m 539.00 450.60 l S
+BT /F1 11 Tf 1 0 0 1 60.00 434.50 Tm (Unkenntlich gemachte Angaben) Tj ET
+BT /F1 11 Tf 1 0 0 1 301.50 434.50 Tm (1) Tj ET
+0.75 G 0.6 w 56.00 450.60 m 539.00 450.60 l S
+0.75 G 0.6 w 56.00 427.20 m 539.00 427.20 l S
+0.75 G 0.6 w 56.00 450.60 m 56.00 427.20 l S
+0.75 G 0.6 w 297.50 450.60 m 297.50 427.20 l S
+0.75 G 0.6 w 539.00 450.60 m 539.00 427.20 l S
+BT /F2 14 Tf 1 0 0 1 56.00 398.30 Tm (Risiken) Tj ET
+0.9 0.9 0.9 rg 56.00 364.60 483.00 23.40 re f 0 0 0 rg
+BT /F2 11 Tf 1 0 0 1 60.00 371.90 Tm (Zeit \(UTC\)) Tj ET
+BT /F2 11 Tf 1 0 0 1 120.38 371.90 Tm (Stufe) Tj ET
+BT /F2 11 Tf 1 0 0 1 180.75 371.90 Tm (Ausgang) Tj ET
+BT /F2 11 Tf 1 0 0 1 301.50 371.90 Tm (Aktion) Tj ET
+0.75 G 0.6 w 56.00 388.00 m 539.00 388.00 l S
+0.75 G 0.6 w 56.00 364.60 m 539.00 364.60 l S
+0.75 G 0.6 w 56.00 388.00 m 56.00 364.60 l S
+0.75 G 0.6 w 116.38 388.00 m 116.38 364.60 l S
+0.75 G 0.6 w 176.75 388.00 m 176.75 364.60 l S
+0.75 G 0.6 w 297.50 388.00 m 297.50 364.60 l S
+0.75 G 0.6 w 539.00 388.00 m 539.00 364.60 l S
+BT /F1 11 Tf 1 0 0 1 60.00 348.50 Tm (09:00:12) Tj ET
+BT /F1 11 Tf 1 0 0 1 120.38 348.50 Tm (mittel) Tj ET
+BT /F1 11 Tf 1 0 0 1 180.75 348.50 Tm (ausgeführt) Tj ET
+BT /F1 11 Tf 1 0 0 1 301.50 348.50 Tm (Kommando: rm -rf build/. Diese Aktion wurde) Tj ET
+BT /F1 11 Tf 1 0 0 1 301.50 333.10 Tm (als riskant eingestuft.) Tj ET
+BT /F1 11 Tf 1 0 0 1 301.50 317.70 Tm (\(destruktives-kommando:rm-rf\)) Tj ET
+0.75 G 0.6 w 56.00 364.60 m 539.00 364.60 l S
+0.75 G 0.6 w 56.00 310.40 m 539.00 310.40 l S
+0.75 G 0.6 w 56.00 364.60 m 56.00 310.40 l S
+0.75 G 0.6 w 116.38 364.60 m 116.38 310.40 l S
+0.75 G 0.6 w 176.75 364.60 m 176.75 310.40 l S
+0.75 G 0.6 w 297.50 364.60 m 297.50 310.40 l S
+0.75 G 0.6 w 539.00 364.60 m 539.00 310.40 l S
+BT /F2 14 Tf 1 0 0 1 56.00 281.50 Tm (Offene Fragen) Tj ET
+BT /F1 11 Tf 1 0 0 1 56.00 262.55 Tm (•) Tj ET
+BT /F1 11 Tf 1 0 0 1 72.00 262.55 Tm (Wurden die gefundenen Zugangsdaten/Geheimnisse nach diesem Vorfall gewechselt \(rotiert\)?) Tj ET
+BT /F2 14 Tf 1 0 0 1 56.00 235.30 Tm (Empfehlungen) Tj ET
+BT /F1 11 Tf 1 0 0 1 56.00 216.35 Tm (•) Tj ET
+BT /F1 11 Tf 1 0 0 1 72.00 216.35 Tm (Die betroffenen Zugangsdaten/Geheimnisse vorsorglich wechseln \(rotieren\), auch wenn sie im) Tj ET
+BT /F1 11 Tf 1 0 0 1 72.00 200.95 Tm (Bericht unkenntlich gemacht wurden.) Tj ET
+BT /F1 11 Tf 1 0 0 1 56.00 185.55 Tm (•) Tj ET
+BT /F1 11 Tf 1 0 0 1 72.00 185.55 Tm (Für wiederkehrende riskante Aktionen strengere Regeln \(Policies\) aktivieren, damit sie künftig) Tj ET
+BT /F1 11 Tf 1 0 0 1 72.00 170.15 Tm (eine Freigabe erfordern.) Tj ET
+BT /F1 11 Tf 1 0 0 1 56.00 154.75 Tm (•) Tj ET
+BT /F1 11 Tf 1 0 0 1 72.00 154.75 Tm (Das signierte Beweispaket \(Audit-Pack\) archivieren und den Schlüssel-Fingerprint über einen) Tj ET
+BT /F1 11 Tf 1 0 0 1 72.00 139.35 Tm (zweiten Kanal bestätigen lassen.) Tj ET
+BT /F2 14 Tf 1 0 0 1 56.00 112.10 Tm (Glossar) Tj ET
+BT /F1 11 Tf 1 0 0 1 56.00 93.15 Tm (•) Tj ET
+BT /F1 11 Tf 1 0 0 1 72.00 93.15 Tm (Agent: Ein KI-Programmierassistent, der auf Anweisung Code liest, schreibt oder Kommandos) Tj ET
+BT /F1 11 Tf 1 0 0 1 72.00 77.75 Tm (ausführt.) Tj ET
+BT /F1 11 Tf 1 0 0 1 56.00 62.35 Tm (•) Tj ET
+BT /F1 11 Tf 1 0 0 1 72.00 62.35 Tm (Redaktion: Das automatische Unkenntlichmachen vertraulicher Angaben \(z. B. Passwörter\),) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 1436 >>
+stream
+BT /F1 8 Tf 1 0 0 1 56.00 42.00 Tm (Dieser Bericht wurde lokal erstellt. Es wurden keine Daten übertragen.) Tj ET
+BT /F1 11 Tf 1 0 0 1 72.00 773.35 Tm (bevor sie gespeichert werden.) Tj ET
+BT /F1 11 Tf 1 0 0 1 56.00 757.95 Tm (•) Tj ET
+BT /F1 11 Tf 1 0 0 1 72.00 757.95 Tm (Policy / Regel: Eine Sicherheitsregel, die riskante Aktionen erkennt und je nach Einstellung) Tj ET
+BT /F1 11 Tf 1 0 0 1 72.00 742.55 Tm (blockiert oder zur Freigabe vorlegt.) Tj ET
+BT /F1 11 Tf 1 0 0 1 56.00 727.15 Tm (•) Tj ET
+BT /F1 11 Tf 1 0 0 1 72.00 727.15 Tm (Hash-Kette: Eine fälschungssichtbare Verkettung aller Ereignisse: Wird nachträglich etwas) Tj ET
+BT /F1 11 Tf 1 0 0 1 72.00 711.75 Tm (verändert, fällt das bei der Prüfung auf.) Tj ET
+BT /F1 11 Tf 1 0 0 1 56.00 696.35 Tm (•) Tj ET
+BT /F1 11 Tf 1 0 0 1 72.00 696.35 Tm (Audit-Pack: Das weitergebbare, signierte Beweispaket der Sitzung.) Tj ET
+0.6 G 0.6 w 56.00 687.60 m 539.00 687.60 l S
+BT /F1 11 Tf 1 0 0 1 56.00 670.95 Tm (Hinweis: Nachträgliche Änderungen an der Aufzeichnung werden erkennbar, aber nicht technisch) Tj ET
+BT /F1 11 Tf 1 0 0 1 56.00 655.55 Tm (unmöglich. Wer Daten und Schlüssel hat, kann eine Akte neu berechnen. Der Bericht zeigt) Tj ET
+BT /F1 11 Tf 1 0 0 1 56.00 640.15 Tm (beobachtbare Handlungen. Die internen „Gedanken“ des Modells zeigt er nicht.) Tj ET
+BT /F1 11 Tf 1 0 0 1 56.00 620.35 Tm (Dieser Bericht wurde lokal erstellt. Es wurden keine Daten übertragen.) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Title (Management-Report: Sitzung demo-2026-05-04-01) /Producer (AuditWall) >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000134 00000 n 
+0000000231 00000 n 
+0000000333 00000 n 
+0000007315 00000 n 
+0000007451 00000 n 
+0000015295 00000 n 
+0000015431 00000 n 
+0000016919 00000 n 
+0000017056 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R /Info 11 0 R >>
+startxref
+17155
+%%EOF
